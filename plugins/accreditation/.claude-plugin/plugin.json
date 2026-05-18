@@ -1,0 +1,13 @@
+{
+  "name": "accreditation",
+  "description": "Claude skills for the accreditation liaison and institutional effectiveness in higher education — SACSCOC substantive change narratives, program review summaries, QEP narratives with HLC/MSCHE/NWCCU/NECHE/WSCUC cross-references, compliance certification sections, off-campus site justifications. 34 C.F.R. Part 602 anchored; multi-accreditor framing throughout. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

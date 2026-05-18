@@ -1,0 +1,13 @@
+{
+  "name": "financial-aid",
+  "description": "Claude skills for the financial aid office in higher education — Title IV-compliant SAP appeals, professional judgment, return of Title IV, award letters, verification requests, financial aid appeals. Title IV citation precision throughout. FERPA-aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

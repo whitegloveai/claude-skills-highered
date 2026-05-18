@@ -1,0 +1,9 @@
+{
+  "name": "communications-marketing",
+  "description": "Claude skills for institutional communications and marketing in higher education — press releases, alumni newsletters, social media institutional style, tactical crisis comms playbooks, recognition announcements, op-eds. FERPA-aware, Clery-aware, ADA/Section 504 web accessibility aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

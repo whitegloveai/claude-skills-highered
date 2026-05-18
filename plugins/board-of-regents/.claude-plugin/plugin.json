@@ -1,0 +1,13 @@
+{
+  "name": "board-of-regents",
+  "description": "Claude skills for the board of regents/trustees office in higher education — agenda building, minutes drafting, regent briefings, policy action tracking, resolution drafting, executive session handling. Open meetings law-aware for public institutions; bylaw-aware for private institutions. FERPA-safe. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "admissions-enrollment",
+  "description": "Claude skills for admissions and enrollment management in higher education — decision letters, rubric-based essay evaluation frameworks (not AI scoring), prospect outreach, waitlist decisions, transfer evaluation, scholarship letters, yield event invitations. FERPA, Title VI, Title IX, ADA aware. ED guidance on AI in admissions referenced. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "academic-affairs",
+  "description": "Claude skills for the provost and academic affairs in higher education — course proposals, program review, faculty search, tenure/promotion narrative scaffolding, syllabus policy sections, academic integrity response, curriculum committee minutes. FERPA, Title VI, Title VII, Section 504/ADA, Title IX, HEOA textbook 20 U.S.C. § 1015b aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

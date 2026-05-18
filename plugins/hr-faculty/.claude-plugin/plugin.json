@@ -1,0 +1,9 @@
+{
+  "name": "hr-faculty",
+  "description": "Claude skills for human resources and faculty affairs in higher education — staff job descriptions, faculty contract letters, evaluation narratives, FMLA-aware leave responses, ADA accommodation drafting via EEOC interactive process, search committee summaries. Title VII, ADA Titles I/II/III, Section 504, FMLA, USERRA, PWFA, PUMP Act aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

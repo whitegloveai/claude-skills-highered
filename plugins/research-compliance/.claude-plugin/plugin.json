@@ -1,0 +1,13 @@
+{
+  "name": "research-compliance",
+  "description": "Claude skills for the office of research compliance in higher education — IRB protocol summaries, conflict-of-interest narratives, research misconduct response, grant budget justifications, sponsored program progress reports, export control questionnaires. Common Rule (45 C.F.R. § 46), 42 C.F.R. Parts 50/93/94, and EAR/ITAR/OFAC anchored. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

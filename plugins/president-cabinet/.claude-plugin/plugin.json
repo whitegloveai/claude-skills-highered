@@ -1,0 +1,9 @@
+{
+  "name": "president-cabinet",
+  "description": "Claude skills for the president's office and cabinet in higher education — campus messages, board briefings, crisis comms (Clery Timely Warning and Emergency Notification), strategic plan narratives, accreditation updates, donor letters. FERPA, Clery, Title IX, 34 C.F.R. Part 602 aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

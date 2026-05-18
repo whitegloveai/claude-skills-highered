@@ -1,0 +1,9 @@
+{
+  "name": "athletics-compliance",
+  "description": "Claude skills for athletics compliance in higher education — NCAA Bylaw rules education, eligibility determination summaries, recruiting communications, student-athlete handbook sections, incident reports, transfer portal communications. NCAA Manual citation by Division and Bylaw. Title IX 34 C.F.R. Part 106.41 aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

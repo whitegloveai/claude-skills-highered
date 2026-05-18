@@ -1,0 +1,13 @@
+{
+  "name": "student-affairs",
+  "description": "Claude skills for student affairs and the dean of students — conduct letters, Title IX investigation summaries, residence life incidents, student org recognition, mental health resources, accommodation letters, FERPA-aware parent communication. Title IX, FERPA, Section 504, ADA, Clery citation hygiene. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

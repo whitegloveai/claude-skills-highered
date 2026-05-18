@@ -1,0 +1,87 @@
+{
+  "name": "whitegloveai-claude-skills-highered",
+  "owner": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "metadata": {
+    "description": "Free, open-source Claude Skills purpose-built for higher education institutional operations. Federal-first regulatory framing (Title IV, FERPA, Title IX, Clery, Common Rule, NCAA, IRS 170(f)(8), Uniform Guidance) with multi-accreditor and multi-state overlay. NIST AI RMF anchored. MIT licensed.",
+    "version": "1.0.0",
+    "homepage": "https://whitegloveai.com/eduhub",
+    "repository": "https://github.com/whitegloveai/claude-skills-highered",
+    "license": "MIT"
+  },
+  "plugins": [
+    {
+      "name": "board-of-regents",
+      "source": "./plugins/board-of-regents",
+      "description": "Skills for the board of regents/trustees office — agenda building, minutes, briefings, policy tracking, resolutions, and executive session handling."
+    },
+    {
+      "name": "president-cabinet",
+      "source": "./plugins/president-cabinet",
+      "description": "Skills for the president's office and cabinet — campus messages, board briefings, crisis comms, strategic plan narratives, accreditation updates, donor letters."
+    },
+    {
+      "name": "admissions-enrollment",
+      "source": "./plugins/admissions-enrollment",
+      "description": "Skills for admissions and enrollment management — decision letters, essay evaluation rubrics, prospect outreach, waitlist decisions, transfer evaluation, scholarship letters, yield event invitations."
+    },
+    {
+      "name": "financial-aid",
+      "source": "./plugins/financial-aid",
+      "description": "Skills for the financial aid office — Title IV-compliant SAP appeals, professional judgment, return of Title IV, award letters, verification requests, financial aid appeals. Title IV citation precision throughout."
+    },
+    {
+      "name": "academic-affairs",
+      "source": "./plugins/academic-affairs",
+      "description": "Skills for the provost and academic affairs — course proposals, program review, faculty search, tenure/promotion narrative scaffolding, syllabus policy, academic integrity response, curriculum committee minutes."
+    },
+    {
+      "name": "student-affairs",
+      "source": "./plugins/student-affairs",
+      "description": "Skills for student affairs and the dean of students — conduct letters, Title IX investigation summaries, residence life incidents, student org recognition, mental health resources, accommodation letters, FERPA-aware parent communication."
+    },
+    {
+      "name": "research-compliance",
+      "source": "./plugins/research-compliance",
+      "description": "Skills for the office of research compliance — IRB protocol summaries, COI narratives, research misconduct response, grant budget justifications, sponsored program progress reports, export control questionnaires. Common Rule, 42 C.F.R. Parts 50/93/94, EAR/ITAR/OFAC anchored."
+    },
+    {
+      "name": "finance-business",
+      "source": "./plugins/finance-business",
+      "description": "Skills for finance and business affairs — budget narratives, fiscal year-end reports, audit responses, bond disclosure sections, vendor RFPs, financial aid impact statements, transparency reports. Uniform Guidance (2 C.F.R. Part 200) aligned."
+    },
+    {
+      "name": "athletics-compliance",
+      "source": "./plugins/athletics-compliance",
+      "description": "Skills for athletics compliance — NCAA Bylaw rules education, eligibility determination summaries, recruiting communications, student-athlete handbook sections, incident reports, transfer portal communications. NCAA Manual citation by Division and Bylaw."
+    },
+    {
+      "name": "hr-faculty",
+      "source": "./plugins/hr-faculty",
+      "description": "Skills for human resources and faculty affairs — staff job descriptions, faculty contract letters, evaluation narratives, FMLA-aware leave responses, ADA accommodation drafting via EEOC interactive process, search committee summaries."
+    },
+    {
+      "name": "communications-marketing",
+      "source": "./plugins/communications-marketing",
+      "description": "Skills for institutional communications and marketing — press releases, alumni newsletters, social media style, crisis comms templates, recognition announcements, op-eds."
+    },
+    {
+      "name": "it-information-security",
+      "source": "./plugins/it-information-security",
+      "description": "Skills for IT and information security — AI acceptable use policy, FERPA data handling policy, vendor risk questionnaires, incident response classification, system of record mapping, AI governance checklists. NIST AI RMF anchored throughout."
+    },
+    {
+      "name": "accreditation",
+      "source": "./plugins/accreditation",
+      "description": "Skills for the accreditation liaison and institutional effectiveness — SACSCOC substantive change narratives, program review summaries, QEP narratives with HLC/MSCHE/NWCCU/NECHE/WSCUC cross-references, compliance certification sections, off-campus site justifications."
+    },
+    {
+      "name": "advancement",
+      "source": "./plugins/advancement",
+      "description": "Skills for advancement, development, and alumni relations — donor thank-you letters, IRS 170(f)(8)-compliant gift acknowledgments, capital campaign narratives, grant proposals, alumni engagement messages, planned giving prospect letters."
+    }
+  ]
+}

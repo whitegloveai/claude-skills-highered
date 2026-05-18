@@ -1,0 +1,9 @@
+{
+  "name": "advancement",
+  "description": "Claude skills for advancement, development, and alumni relations in higher education — donor thank-you letters, IRS § 170(f)(8)-compliant gift acknowledgments, capital campaign narratives, foundation/corporate grant proposals, alumni engagement messages, planned giving prospect letters. IRS § 501(c)(3), § 170(f)(8), § 6115, UBIT aware. NIST AI RMF aligned.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}

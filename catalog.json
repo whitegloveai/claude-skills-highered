@@ -1,0 +1,1211 @@
+{
+  "name": "whitegloveai-claude-skills-highered",
+  "version": "1.0.0",
+  "description": "WhitegloveAI Claude Skills Library for Higher Education \u2014 87 skills across 14 plugins. Federal-first regulatory framing with multi-accreditor and multi-state overlay. NIST AI RMF anchored. MIT licensed.",
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "academic-affairs",
+      "description": "Claude skills for the provost and academic affairs in higher education \u2014 course proposals, program review, faculty search, tenure/promotion narrative scaffolding, syllabus policy sections, academic integrity response, curriculum committee minutes. FERPA, Title VI, Title VII, Section 504/ADA, Title IX, HEOA textbook 20 U.S.C. \u00a7 1015b aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/academic-affairs",
+      "skills": [
+        {
+          "name": "academic-integrity-response",
+          "description": "Drafts a notice-of-academic-integrity-concern letter to a student from a faculty member or academic integrity officer, covering the alleged violation (plagiarism, unauthorized AI use, cheating, fabrication, unauthorized collaboration), the facts as observed, the institutional response process (resolution conference vs. formal hearing), the student's rights, and the appeal pathway. Due process language baked in. Does NOT determine responsibility or recommend a sanction.",
+          "path": "plugins/academic-affairs/skills/academic-integrity-response",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-unauthorized-ai-notice.md"
+          ],
+          "references": [
+            "due-process-elements.md"
+          ]
+        },
+        {
+          "name": "course-proposal-narrative",
+          "description": "Drafts a new-course proposal narrative for the institution's curriculum committee, covering rationale, student learning outcomes, instructional methods, assessment plan, accreditor alignment, library and IT resource needs, and general education or transferability designations. Use when a faculty member, program coordinator, or department chair needs a structured first draft to attach to a curriculum committee submission. Plain language for departmental and college-level review.",
+          "path": "plugins/academic-affairs/skills/course-proposal-narrative",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-data-ethics-course.md"
+          ],
+          "references": [
+            "learning-outcomes-verbs.md"
+          ]
+        },
+        {
+          "name": "curriculum-committee-minutes",
+          "description": "Drafts the minutes of a curriculum committee meeting, covering proposals reviewed, motions made and seconded, votes recorded, action items assigned, and follow-up scheduled. Captures procedural compliance with institutional faculty governance policy. Use when a curriculum committee chair, secretary, or academic affairs analyst needs a structured first draft after a meeting, suitable for the committee's permanent record and for routing to college and university curriculum committees.",
+          "path": "plugins/academic-affairs/skills/curriculum-committee-minutes",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-curriculum-committee-minutes.md"
+          ],
+          "references": [
+            "motion-language-bank.md"
+          ]
+        },
+        {
+          "name": "faculty-search-job-description",
+          "description": "Drafts a tenure-track or non-tenure-track faculty position description compliant with Title VI, Title VII, and Title IX nondiscrimination requirements. Includes institutional posting language, qualifications structured to support a defensible search file, required equal-opportunity statement, and accommodation language. Use when a department chair, search committee chair, or HR partner needs a structured first draft for posting on the institutional applicant tracking system and on national disciplinary boards.",
+          "path": "plugins/academic-affairs/skills/faculty-search-job-description",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-assistant-professor-history.md"
+          ],
+          "references": [
+            "title-vii-search-file-checklist.md"
+          ]
+        },
+        {
+          "name": "program-review-report",
+          "description": "Drafts the body of an academic program review report on a five- to seven-year institutional cycle, covering program description, student outcomes assessment, faculty profile, curriculum coherence, resource adequacy, recommendations, and an action plan. Use when a department chair, program coordinator, or self-study committee needs a structured first draft to attach to the institution's program review process. Aligned to regional accreditor expectations (SACSCOC, HLC, MSCHE, NWCCU, NECHE, WSCUC) in examples.",
+          "path": "plugins/academic-affairs/skills/program-review-report",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-history-program-review.md"
+          ],
+          "references": [
+            "accreditor-standards-crosswalk.md"
+          ]
+        },
+        {
+          "name": "syllabus-policy-section",
+          "description": "Drafts the institutional policy section of a course syllabus, including academic integrity, accessibility under Section 504 and the ADA, Title IX mandatory reporting, religious accommodation, AI tool use policy, textbook cost disclosure under 20 U.S.C. \u00a7 1015b, and FERPA classroom-recording notice. Use when a faculty member, course coordinator, or program director needs a complete, compliant policy block to attach to the course-specific portion of the syllabus. Multi-state AI in classroom framing.",
+          "path": "plugins/academic-affairs/skills/syllabus-policy-section",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-syllabus-policy-block.md"
+          ],
+          "references": [
+            "ai-policy-language-bank.md"
+          ]
+        },
+        {
+          "name": "tenure-promotion-narrative-helper",
+          "description": "Structures a candidate's tenure and promotion case statement covering teaching, scholarship or creative work, and service, aligned to the institutional standards in the faculty handbook. Use when a tenure-track or promotable faculty member is preparing the candidate statement that accompanies the dossier under departmental, college, and provost-level review. Does NOT make a recommendation on tenure or promotion. Title VII adverse-action awareness baked in.",
+          "path": "plugins/academic-affairs/skills/tenure-promotion-narrative-helper",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-tenure-candidate-statement.md"
+          ],
+          "references": [
+            "title-vii-tenure-adverse-action.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "accreditation",
+      "description": "Claude skills for the accreditation liaison and institutional effectiveness in higher education \u2014 SACSCOC substantive change narratives, program review summaries, QEP narratives with HLC/MSCHE/NWCCU/NECHE/WSCUC cross-references, compliance certification sections, off-campus site justifications. 34 C.F.R. Part 602 anchored; multi-accreditor framing throughout. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/accreditation",
+      "skills": [
+        {
+          "name": "compliance-certification-section",
+          "description": "Drafts a section of an institutional compliance certification (SACSCOC), assurance argument (HLC), self-study (MSCHE), Year Seven Mission Fulfillment report (NWCCU), comprehensive evaluation self-study (NECHE), or institutional report (WSCUC) addressing a specific Principle, Criterion, or Standard with evidence and assessment. Anchored to 34 C.F.R. Part 602. Use when the accreditation liaison, self-study chair, or section writer needs a structured first draft. Does NOT certify institutional compliance; that determination is reserved to the accreditor.",
+          "path": "plugins/accreditation/skills/compliance-certification-section",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-faculty-credentials-section.md"
+          ],
+          "references": [
+            "standard-cross-walk.md"
+          ]
+        },
+        {
+          "name": "off-campus-site-justifier",
+          "description": "Drafts the substantive change justification narrative for a new off-campus instructional site, additional location, or branch campus \u2014 mission fit, market demand, faculty plan, library and IT resources, student services parity, financial sustainability, and approval pathway. Anchored to 34 C.F.R. \u00a7 602.22 and the institution's accreditor substantive change policy (SACSCOC, HLC, MSCHE, NWCCU, NECHE, WSCUC). Use when the accreditation liaison, provost's office, or expansion lead needs a structured first draft. Does NOT classify the change category or commit institutional resources; those acts belong to the accreditation liaison, the cabinet, and the board.",
+          "path": "plugins/accreditation/skills/off-campus-site-justifier",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-northern-county-site.md"
+          ],
+          "references": [
+            "site-classification-thresholds.md"
+          ]
+        },
+        {
+          "name": "program-review-summary",
+          "description": "Drafts the executive summary section of an academic program review for accreditation and institutional effectiveness purposes \u2014 program mission, student learning outcomes, assessment results, faculty profile, resource adequacy, recommendations, and action plan. Anchored to 34 C.F.R. Part 602 and the institution's accreditor program review expectations (SACSCOC, HLC, MSCHE, NWCCU, NECHE, WSCUC). Use when the institutional effectiveness office, department chair, or program director needs a structured first draft of the executive summary. Does NOT issue program review findings or sanctions \u2014 those are reserved to the institution's program review committee and the provost.",
+          "path": "plugins/accreditation/skills/program-review-summary",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-bs-computer-science-review.md"
+          ],
+          "references": [
+            "program-review-evidence-checklist.md"
+          ]
+        },
+        {
+          "name": "qep-narrative-helper",
+          "description": "Drafts the institutional Quality Enhancement Plan (QEP) narrative for SACSCOC reaffirmation \u2014 topic identification, literature support, institutional process, learning outcomes, assessment plan, and implementation timeline \u2014 or the equivalent narrative at other regional accreditors (HLC Quality Initiative, MSCHE Periodic Review priorities, NWCCU Mission Fulfillment evidence, NECHE strategic improvement, WSCUC Educational Effectiveness component). Anchored to 34 C.F.R. Part 602. Use when the accreditation liaison, QEP director, or institutional effectiveness office needs a structured first draft. Does NOT certify the QEP topic, set assessment thresholds, or commit institutional resources; those acts belong to the QEP committee, the provost, and the board.",
+          "path": "plugins/accreditation/skills/qep-narrative-helper",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-information-literacy-qep.md"
+          ],
+          "references": [
+            "qep-equivalents-by-accreditor.md"
+          ]
+        },
+        {
+          "name": "sacscoc-substantive-change-narrative",
+          "description": "Drafts the narrative section of a substantive change notification or prospectus submitted to a regional or national accreditor \u2014 new program, new instructional location, distance education modality change, merger or consolidation, or change of legal status. Anchored to 34 C.F.R. \u00a7 602.22 and the institution's accreditor substantive change policy (SACSCOC, HLC, MSCHE, NWCCU, NECHE, WSCUC, ABHE, ACCSC). Use when the accreditation liaison needs a structured first draft to route through institutional review. Does NOT determine whether the change requires notification, prospectus, or prior approval \u2014 that determination is reserved to the accreditation liaison in consultation with the accreditor staff.",
+          "path": "plugins/accreditation/skills/sacscoc-substantive-change-narrative",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-new-msw-program.md"
+          ],
+          "references": [
+            "multi-accreditor-pathways.md",
+            "substantive-change-categories.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "admissions-enrollment",
+      "description": "Claude skills for admissions and enrollment management in higher education \u2014 decision letters, rubric-based essay evaluation frameworks (not AI scoring), prospect outreach, waitlist decisions, transfer evaluation, scholarship letters, yield event invitations. FERPA, Title VI, Title IX, ADA aware. ED guidance on AI in admissions referenced. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/admissions-enrollment",
+      "skills": [
+        {
+          "name": "admission-decision-letter",
+          "description": "Drafts an admission decision letter for a prospective undergraduate or graduate student in one of four standard variants \u2014 admit, deny, defer, or conditional admit \u2014 including the institution's required notice language, conditions of admission where applicable, financial aid and orientation next steps, and an empathetic close for denials. Use when an admissions counselor, dean of admissions, or graduate program director needs to send a decision letter that is FERPA-safe, Title VI / Title IX neutral, and consistent with the institution's published admissions policy. Output is the letter body and required attachments list; it does not generate the admissions decision itself.",
+          "path": "plugins/admissions-enrollment/skills/admission-decision-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-undergraduate-decision-variants.md"
+          ],
+          "references": [
+            "decision-letter-checklist.md"
+          ]
+        },
+        {
+          "name": "application-essay-evaluator-rubric",
+          "description": "Structures a rubric framework and a reader's notes scaffold that trained human admissions readers use when evaluating application essays \u2014 criteria, performance descriptors, and the bias-mitigation checklist that surrounds the rubric. Use when a director of admissions, an admissions reader trainer, or an enrollment management leader is building or refreshing the institution's essay evaluation framework. The skill does NOT score essays, does NOT make admissions decisions, and does NOT recommend admit / deny outcomes. AI must not be used to score essays or to make admissions decisions; the skill produces the structure trained human readers work inside.",
+          "path": "plugins/admissions-enrollment/skills/application-essay-evaluator-rubric",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-freshman-essay-rubric.md"
+          ],
+          "references": [
+            "ai-in-admissions-guardrails.md",
+            "rubric-design-principles.md"
+          ]
+        },
+        {
+          "name": "prospect-outreach-message",
+          "description": "Drafts a personalized outreach message from an admissions counselor to a prospective student or family in one of four moments \u2014 first contact after a lead lands, response to an inquiry, invitation to a campus or virtual visit, or follow-up after a visit. Plain language, age-appropriate for 18-year-olds and families, FERPA-aware, and free of the form-letter feel that prospective students screen out. Use when a counselor needs to send a single-prospect or small-batch outreach message that sounds like it came from a real person at the institution.",
+          "path": "plugins/admissions-enrollment/skills/prospect-outreach-message",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-outreach-moments.md"
+          ],
+          "references": [
+            "four-moments-cheatsheet.md"
+          ]
+        },
+        {
+          "name": "scholarship-decision-letter",
+          "description": "Drafts a scholarship award letter or scholarship denial letter across four common scholarship types \u2014 institutional merit, named scholarship, athletics scholarship (NCAA Bylaw aware), and endowed scholarship \u2014 including the amount and renewal terms for awards, donor stewardship expectations where applicable, financial aid office coordination, and an empathetic close for denials. Use when an admissions counselor, scholarship committee chair, athletics compliance officer, or financial aid office staff member is communicating a scholarship decision. FERPA-safe; coordinated with the financial aid office because scholarship awards interact with the Title IV aid package.",
+          "path": "plugins/admissions-enrollment/skills/scholarship-decision-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-scholarship-letters.md"
+          ],
+          "references": [
+            "scholarship-types-cheatsheet.md"
+          ]
+        },
+        {
+          "name": "transfer-evaluation-summary",
+          "description": "Drafts the structured summary of a transfer credit evaluation for a transfer applicant \u2014 credits accepted, credits not accepted with reason, residency requirement, degree applicability, and the transcript articulation pathway. Use when a transfer credit evaluator, registrar's office analyst, or transfer-admission counselor needs to send the applicant a clear, FERPA-safe summary that explains the evaluation, references the institution's published transfer policy, and is consistent with the regional accreditor's transfer-of-credit standard.",
+          "path": "plugins/admissions-enrollment/skills/transfer-evaluation-summary",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-transfer-evaluation.md"
+          ],
+          "references": [
+            "regional-accreditor-transfer-standards.md",
+            "transfer-articulation-decision-tree.md"
+          ]
+        },
+        {
+          "name": "waitlist-decision-letter",
+          "description": "Drafts a waitlist offer letter (extending a waitlist place to an applicant) or a waitlist final decision letter (admit from waitlist or deny from waitlist) with clear timeline expectations, financial aid implications, and an empathetic close for denials. Use when an admissions counselor, dean of admissions, or graduate program coordinator is releasing waitlist offers in the spring decision cycle, calling applicants up from the waitlist as the class settles, or closing the waitlist at the end of the cycle. FERPA-safe, Title VI / Title IX neutral, and free of predictive language.",
+          "path": "plugins/admissions-enrollment/skills/waitlist-decision-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-waitlist-variants.md"
+          ],
+          "references": [
+            "waitlist-letter-checklist.md"
+          ]
+        },
+        {
+          "name": "yield-event-invitation",
+          "description": "Drafts an invitation to an admitted-student yield event \u2014 admitted students day, open house, virtual session, regional gathering \u2014 that admitted students and their families read and act on. Plain language, inclusive, FERPA-safe, with ADA Title II / III event accessibility considerations built in (accessibility contact, accommodation request method, accessible parking and transit, dietary accommodations). Use when an admissions office is releasing invitations to admitted students between the decision and the May 1 deposit deadline.",
+          "path": "plugins/admissions-enrollment/skills/yield-event-invitation",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-yield-event-invitations.md"
+          ],
+          "references": [
+            "event-type-cheatsheet.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "advancement",
+      "description": "Claude skills for advancement, development, and alumni relations in higher education \u2014 donor thank-you letters, IRS \u00a7 170(f)(8)-compliant gift acknowledgments, capital campaign narratives, foundation/corporate grant proposals, alumni engagement messages, planned giving prospect letters. IRS \u00a7 501(c)(3), \u00a7 170(f)(8), \u00a7 6115, UBIT aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/advancement",
+      "skills": [
+        {
+          "name": "alumni-engagement-message",
+          "description": "Drafts an alumni engagement message tailored to audience and occasion \u2014 class reunion invitation, regional gathering invitation, mentorship program recruitment, volunteer opportunity, giving day appeal, career services solicitation. Plain and warm, audience-appropriate to the alumni's class year and career stage. Used by alumni relations officers, regional chapter staff, annual giving teams, and career services. Not an IRS gift acknowledgment \u2014 those live in the gift-acknowledgment-tax-letter skill.",
+          "path": "plugins/advancement/skills/alumni-engagement-message",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-25th-reunion-invitation.md"
+          ],
+          "references": [
+            "segment-tone-map.md"
+          ]
+        },
+        {
+          "name": "capital-campaign-narrative",
+          "description": "Drafts the case-statement narrative for a higher education capital campaign \u2014 case for support, funding priorities, gift levels, naming opportunities, donor recognition, leadership structure, and multi-year framing. Used by chief advancement officers, campaign directors, principal gifts staff, and case-statement consultants when assembling the prospectus that goes to lead donors and the campaign committee. Plain language, evidence-based, jurisdiction-agnostic. Specific naming threshold dollar amounts and donor names live in examples only.",
+          "path": "plugins/advancement/skills/capital-campaign-narrative",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-comprehensive-campaign-case.md"
+          ],
+          "references": [
+            "case-statement-structure.md"
+          ]
+        },
+        {
+          "name": "donor-thank-you-letter",
+          "description": "Drafts a warm, personal stewardship thank-you letter to a donor in response to an outright gift, pledge payment, anniversary of a named fund, or follow-up to a giving conversation. Stewardship-focused, references the impact of the gift, signed by a gift officer, dean, president, or volunteer leader. This is NOT a tax-compliant gift acknowledgment under 26 U.S.C. \u00a7 170(f)(8) \u2014 that is the gift-acknowledgment-tax-letter skill. Use both together for any contribution of $250 or more.",
+          "path": "plugins/advancement/skills/donor-thank-you-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-first-time-donor.md"
+          ],
+          "references": [
+            "stewardship-tone-checklist.md"
+          ]
+        },
+        {
+          "name": "gift-acknowledgment-tax-letter",
+          "description": "Drafts an IRS-compliant contemporaneous written acknowledgment for a charitable contribution of $250 or more under 26 U.S.C. \u00a7 170(f)(8), and for quid pro quo contributions over $75 under 26 U.S.C. \u00a7 6115. Produces the substantiation letter the donor relies on to claim a charitable deduction. Use when an advancement services analyst or gift officer is acknowledging a cash gift, a non-cash gift, a pledge payment, or a quid pro quo contribution (gala ticket, auction item, premium). Does NOT determine fair market value of non-cash property \u2014 that is the donor's responsibility under 26 C.F.R. \u00a7 1.170A-13(b) and, for items over $5,000, generally requires a qualified appraisal.",
+          "path": "plugins/advancement/skills/gift-acknowledgment-tax-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-cash-gift-acknowledgment.md",
+            "brookmere-gala-quid-pro-quo.md"
+          ],
+          "references": [
+            "irs-170f8-elements-checklist.md",
+            "quid-pro-quo-decision-tree.md"
+          ]
+        },
+        {
+          "name": "grant-proposal-drafter",
+          "description": "Drafts the narrative of a foundation or corporate grant proposal \u2014 statement of need, project description, goals and outcomes, methods, evaluation, budget summary, institutional capacity, and sustainability. Distinct from federal scientific budget justifications. Used by foundation relations officers, corporate relations officers, sponsored programs analysts, and program directors. Cites Uniform Guidance flow-down (2 C.F.R. Part 200) only when foundation or corporate funds will pass through a federal prime award.",
+          "path": "plugins/advancement/skills/grant-proposal-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-foundation-proposal.md"
+          ],
+          "references": [
+            "proposal-section-map.md"
+          ]
+        },
+        {
+          "name": "planned-giving-prospect-letter",
+          "description": "Drafts an introductory or follow-up letter to a planned giving prospect \u2014 bequest intent, charitable gift annuity, charitable remainder trust, charitable lead trust, life insurance designation, or retirement account beneficiary designation. Plain language, references the IRS framework for charitable planned-giving instruments at high level, and defers detailed financial and tax advice to the donor's financial and legal advisors. Used by planned giving directors, gift officers, and legacy program staff.",
+          "path": "plugins/advancement/skills/planned-giving-prospect-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-bequest-confirmation.md"
+          ],
+          "references": [
+            "planned-giving-instrument-citation-map.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "athletics-compliance",
+      "description": "Claude skills for athletics compliance in higher education \u2014 NCAA Bylaw rules education, eligibility determination summaries, recruiting communications, student-athlete handbook sections, incident reports, transfer portal communications. NCAA Manual citation by Division and Bylaw. Title IX 34 C.F.R. Part 106.41 aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/athletics-compliance",
+      "skills": [
+        {
+          "name": "athletics-incident-report",
+          "description": "Drafts an internal athletics incident report capturing facts of an athletics-related event \u2014 injury, conduct violation, eligibility concern, Title IX concern, recruiting violation, NIL deal question, hazing allegation \u2014 for routing to athletics compliance, sports medicine, conduct, Title IX, or general counsel as appropriate. Notes any Clery cross-reporting under 20 U.S.C. \u00a7 1092(f) and any NCAA Bylaw 19 (Division I) self-report exposure by Division. FERPA-safe; identifies the routing path inside the institution.",
+          "path": "plugins/athletics-compliance/skills/athletics-incident-report",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-recruiting-near-miss-report.md"
+          ],
+          "references": [
+            "clery-csa-quick-reference.md",
+            "incident-type-routing-matrix.md"
+          ]
+        },
+        {
+          "name": "eligibility-determination-summary",
+          "description": "Structures a summary of the facts relevant to a student-athlete's eligibility status \u2014 initial eligibility, continuing eligibility, transfer eligibility, or medical hardship waiver \u2014 for review by the institutional eligibility certifier. Cites the relevant Division and Bylaw (e.g., NCAA Division I Bylaw 14.3 initial, 14.4 continuing, 14.5 transfer; the parallel chapters in Division II and Division III). Use when athletics compliance or an academic athletics advisor needs a structured first draft to attach to the institutional certification file. Does NOT make the eligibility determination \u2014 that decision is reserved to the institutional certifier under NCAA Bylaw 14.01 family and parallel provisions.",
+          "path": "plugins/athletics-compliance/skills/eligibility-determination-summary",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-transfer-eligibility-summary.md"
+          ],
+          "references": [
+            "eligibility-bylaw-citation-map.md",
+            "ferpa-routing-checklist.md"
+          ]
+        },
+        {
+          "name": "ncaa-rules-education-bulletin",
+          "description": "Drafts a rules education bulletin distributed to coaches, student-athletes, and athletics staff explaining a specific NCAA Bylaw \u2014 recruiting periods, permissible benefits, NIL disclosure, agent rules, countable athletically related activities, complimentary admissions, and similar topics. Cites by NCAA Division (I, II, or III) and Bylaw section. Use when athletics compliance staff need a written, distributable bulletin that walks through the rule, common scenarios, do's and don'ts, and the institution's self-report pathway. Does NOT make NCAA eligibility determinations or predict enforcement outcomes.",
+          "path": "plugins/athletics-compliance/skills/ncaa-rules-education-bulletin",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-recruiting-period-bulletin.md"
+          ],
+          "references": [
+            "ncaa-division-bylaw-citation-map.md",
+            "rules-education-bulletin-checklist.md"
+          ]
+        },
+        {
+          "name": "recruiting-coordinator-message",
+          "description": "Drafts a recruiting message from a coach or recruiting coordinator to a Prospective Student-Athlete (PSA) compliant with the applicable Division's contact and communication bylaws \u2014 recruiting calendar (NCAA Division I Bylaw 13.17 and parallel chapters), contact periods (NCAA Division I Bylaw 13.1), evaluations, official and unofficial visit conversations, and electronic communication limits. Use when a coaching staff needs a message ready to send and wants the language reviewed against the recruiting calendar and contact rules. Cites by Division and Bylaw.",
+          "path": "plugins/athletics-compliance/skills/recruiting-coordinator-message",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-soccer-follow-up.md"
+          ],
+          "references": [
+            "recruiting-calendar-quick-reference.md",
+            "recruiting-message-do-not-use-phrases.md"
+          ]
+        },
+        {
+          "name": "student-athlete-handbook-section",
+          "description": "Drafts a section of the student-athlete handbook covering a specific topic \u2014 NIL (NCAA Division I Bylaw 22 plus state and institutional NIL policy), drug testing, transfer portal, time demands and countable athletically related activities (NCAA Division I Bylaw 17.1), mental health resources, conduct, agent rules, complimentary admissions, awards and benefits. Plain-language, FERPA-safe, Title IX athletics (34 C.F.R. \u00a7 106.41) aware. Use when the athletics compliance office, student-athlete advisory committee (SAAC), or faculty athletics representative is updating the handbook.",
+          "path": "plugins/athletics-compliance/skills/student-athlete-handbook-section",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-nil-handbook-section.md"
+          ],
+          "references": [
+            "handbook-section-tone-guide.md",
+            "handbook-topic-bylaw-map.md"
+          ]
+        },
+        {
+          "name": "transfer-portal-communication",
+          "description": "Drafts a communication to a student-athlete entering or having entered the NCAA Transfer Portal, addressing notification-of-transfer process, release timing, scholarship implications, eligibility considerations under the current transfer rules (NCAA Division I Bylaw 14.5 and parallel Division II / III provisions, including the post-2024 NCAA transfer framework), and academic continuity. Used by athletics compliance, head coaches, athletics academic advisors, and faculty athletics representatives. FERPA-safe.",
+          "path": "plugins/athletics-compliance/skills/transfer-portal-communication",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-transfer-portal-message.md"
+          ],
+          "references": [
+            "transfer-portal-communication-checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "board-of-regents",
+      "description": "Claude skills for the board of regents/trustees office in higher education \u2014 agenda building, minutes drafting, regent briefings, policy action tracking, resolution drafting, executive session handling. Open meetings law-aware for public institutions; bylaw-aware for private institutions. FERPA-safe. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/board-of-regents",
+      "skills": [
+        {
+          "name": "agenda-builder",
+          "description": "Drafts a board of regents, trustees, or governors meeting agenda that satisfies the institution's bylaws and the applicable state open meetings law for public institutions. Organizes required notice elements, call to order, roll call, approval of prior minutes, consent agenda, action items, discussion items, executive session topics with statutory basis, public comment, and adjournment. Use when the board secretary, clerk, chair, or chief of staff is preparing the agenda for a regular, special, or emergency meeting. Does not authorize executive session or determine which topics qualify under state law \u2014 those reviews are reserved to general counsel.",
+          "path": "plugins/board-of-regents/skills/agenda-builder",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-regular-meeting-agenda.md"
+          ],
+          "references": [
+            "agenda-section-checklist.md",
+            "consent-agenda-eligibility.md"
+          ]
+        },
+        {
+          "name": "executive-session-handler",
+          "description": "Drafts a notice and procedural memo for entering executive (closed) session under the applicable state open meetings law for public institutions, or under the institutional bylaws for private institutions. Identifies the statutory or bylaw basis for closure (personnel, attorney-client privilege, real estate, security, student matters under FERPA), the topics permitted in closed session, the prohibition on taking final action in closed session where state law requires, and the re-open and minutes pathway. Use when the board secretary, board chair, or general counsel is preparing the executive session block of an agenda or briefing the board on closure procedure. Does not certify the legality of any specific closure \u2014 that review is reserved to general counsel.",
+          "path": "plugins/board-of-regents/skills/executive-session-handler",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-executive-session-memo.md"
+          ],
+          "references": [
+            "closure-basis-table.md",
+            "post-session-handling.md"
+          ]
+        },
+        {
+          "name": "minutes-drafter",
+          "description": "Drafts board of regents, trustees, or governors meeting minutes that satisfy the institution's bylaws and the applicable state open meetings law for public institutions. Captures attendance, quorum determination, motions and seconds, votes recorded by name on action items, discussion summary (not transcript), executive session entry and exit timestamps with statutory basis cited, and the approval and correction pathway. Use when the board secretary, clerk, or recording officer is converting meeting notes or a recording into draft minutes. Does not certify minutes \u2014 final approval and certification belong to the board itself.",
+          "path": "plugins/board-of-regents/skills/minutes-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-regular-meeting-minutes.md"
+          ],
+          "references": [
+            "executive-session-minutes.md",
+            "named-vote-formatting.md"
+          ]
+        },
+        {
+          "name": "policy-action-tracker",
+          "description": "Drafts a tracking document for board-level policy actions moving through the institution's policy lifecycle \u2014 first reading, public comment, second reading, vote, effective date, distribution, and post-adoption review. Covers standard policy categories \u2014 academic, business and finance, human resources, student, research, audit and risk, athletics, IT and AI governance \u2014 and the constituency consultation pathway. Use when the board secretary, governance committee, or office of the president is managing the policy docket. Does not approve or adopt a policy; it tracks the formal record of board action.",
+          "path": "plugins/board-of-regents/skills/policy-action-tracker",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-ai-policy-tracker.md"
+          ],
+          "references": [
+            "policy-category-map.md",
+            "review-cycle-defaults.md"
+          ]
+        },
+        {
+          "name": "regent-briefing-memo",
+          "description": "Drafts a plain-language briefing memo to a regent or trustee on a specific topic \u2014 proposed policy, capital project, accreditation update, presidential evaluation criteria, audit finding, legislative matter, enrollment outlook, or AI governance posture. Output is one to three pages, action-oriented, evidence-based, and FERPA-safe when student matters appear. Use when the office of the president, the board chair, the board secretary, or general counsel needs to prepare a regent for a decision, a committee meeting, or an oversight conversation. Does not substitute for the formal board packet; complements it.",
+          "path": "plugins/board-of-regents/skills/regent-briefing-memo",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-ai-policy-briefing.md"
+          ],
+          "references": [
+            "memo-classification-guide.md",
+            "topic-checklist.md"
+          ]
+        },
+        {
+          "name": "resolution-drafter",
+          "description": "Drafts a board of regents, trustees, or governors resolution in standard parliamentary form \u2014 \"Whereas... Whereas... Now, therefore, be it resolved...\" \u2014 with citation to the bylaw, statute, regulation, or policy authorizing the board action. Covers common resolution categories \u2014 appointments, honorary degrees, naming, capital project authorization, debt issuance, policy adoption, recognition, bylaws amendments, and presidential evaluation. Use when the board secretary, committee chair, office of the president, or general counsel is preparing a resolution for inclusion in a board packet. Does not adopt the resolution; the board adopts by motion and vote.",
+          "path": "plugins/board-of-regents/skills/resolution-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-capital-project-resolution.md"
+          ],
+          "references": [
+            "resolution-numbering.md",
+            "whereas-clause-patterns.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "communications-marketing",
+      "description": "Claude skills for institutional communications and marketing in higher education \u2014 press releases, alumni newsletters, social media institutional style, tactical crisis comms playbooks, recognition announcements, op-eds. FERPA-aware, Clery-aware, ADA/Section 504 web accessibility aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/communications-marketing",
+      "skills": [
+        {
+          "name": "alumni-newsletter-builder",
+          "description": "Drafts a monthly or quarterly alumni newsletter with sections for alumni accomplishments, institution news, upcoming events, giving opportunities, class notes, and recognition. Use when the alumni relations editor, the advancement communications team, or a school or college communicator needs a structured first draft for review. Plain language, warm but professional voice. FERPA-aware on current student references; alumni name use is tracked against the institution's preference and contact-status records.",
+          "path": "plugins/communications-marketing/skills/alumni-newsletter-builder",
+          "advisory_scaffolding": false,
+          "examples": [
+            "quarterly-fall-edition.md"
+          ],
+          "references": [
+            "accessibility-checklist.md",
+            "newsletter-section-blocks.md"
+          ]
+        },
+        {
+          "name": "crisis-comms-template",
+          "description": "Drafts the communications team's tactical crisis-comms playbook \u2014 media holding statement variants, talking points, journalist outreach script, social media response tree, FAQ document, internal comms cascade, and press-officer go-bag. Use when the chief communications officer, press secretary, or social media manager is building or refreshing the comms-team tactical playbook that wraps around the institution's Clery-triggered messages. Distinct from the president-cabinet plugin's `crisis-comms-template`, which covers presidential-voice messages and the Clery Timely Warning and Emergency Notification legal triggers.",
+          "path": "plugins/communications-marketing/skills/crisis-comms-template",
+          "advisory_scaffolding": false,
+          "examples": [
+            "residence-hall-incident-playbook.md"
+          ],
+          "references": [
+            "holding-statement-variants.md",
+            "social-response-decision-tree.md"
+          ]
+        },
+        {
+          "name": "op-ed-drafter",
+          "description": "Drafts an op-ed under an institutional leader's byline (president, provost, dean, regent chair, faculty leader) on an institutional issue \u2014 public policy debate, sector trends, community engagement, research findings, current event response. Use when the office of the president, the office of the provost, a dean's office, or the chief communications officer needs a structured first draft for placement in a regional newspaper, a sector outlet, or the institution's own platform. Op-ed conventions throughout \u2014 lead, argument, evidence, call to action, byline. Plain language. FERPA-aware on student references.",
+          "path": "plugins/communications-marketing/skills/op-ed-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "state-appropriations-op-ed.md"
+          ],
+          "references": [
+            "op-ed-structure-conventions.md",
+            "voice-profile-builder.md"
+          ]
+        },
+        {
+          "name": "press-release-drafter",
+          "description": "Drafts an institutional press release in AP style on a news topic \u2014 research finding, faculty award, capital project, enrollment milestone, leadership appointment, or accreditation news \u2014 with headline, dateline, lead, body, supporting quotes, and institutional boilerplate. Use when the communications office, a school or college communicator, or the chief of staff needs a first draft to circulate for approval. FERPA-safe when individuals are referenced; routes through the chief communications officer or designated press officer before release.",
+          "path": "plugins/communications-marketing/skills/press-release-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "research-grant-release.md"
+          ],
+          "references": [
+            "ap-style-quick-reference.md",
+            "ferpa-naming-checklist.md"
+          ]
+        },
+        {
+          "name": "recognition-announcement",
+          "description": "Drafts a recognition announcement for a faculty award, staff award, student award, alumni award, honorary degree, or named recognition. Use when a school or college communicator, the alumni office, the office of the president, or the human resources communicator needs a warm, sincere, audience-appropriate announcement to publish on the institutional website, in the alumni newsletter, in the staff intranet, or in a press release. FERPA-aware on current student references; donor-naming and right-of-publicity considerations addressed.",
+          "path": "plugins/communications-marketing/skills/recognition-announcement",
+          "advisory_scaffolding": false,
+          "examples": [
+            "faculty-teaching-award.md"
+          ],
+          "references": [
+            "recognition-types-checklist.md",
+            "voice-and-tone-do-dont.md"
+          ]
+        },
+        {
+          "name": "social-media-institutional-style",
+          "description": "Drafts platform-specific social media content (LinkedIn, Instagram, Facebook, X, TikTok, YouTube) consistent with the institution's voice and brand. Use when the social media manager, school or college communicator, or athletics communicator needs platform-tailored copy, alt text, captions, and hashtags for a single news moment, recurring content series, or campaign. Accessibility-compliant \u2014 alt text on every image, captions on every video, plain-language captions. FERPA-aware on student references; copyright-aware on third-party content.",
+          "path": "plugins/communications-marketing/skills/social-media-institutional-style",
+          "advisory_scaffolding": false,
+          "examples": [
+            "research-grant-cross-platform.md"
+          ],
+          "references": [
+            "platform-norms-cheat-sheet.md",
+            "social-media-accessibility-checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "finance-business",
+      "description": "Claude skills for finance and business affairs in higher education \u2014 budget narratives, fiscal year-end reports, audit responses, bond disclosure sections, vendor RFPs, financial aid impact statements, transparency reports. Uniform Guidance (2 C.F.R. Part 200), EDGAR, Single Audit Act, Title IV financial responsibility, GASB/FASB aligned. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/finance-business",
+      "skills": [
+        {
+          "name": "audit-response-helper",
+          "description": "Drafts the institution's management response to an external audit finding \u2014 Single Audit finding under 2 C.F.R. Part 200, Subpart F, financial statement audit finding, Title IV program review finding under 34 C.F.R. Part 668, NCAA financial audit finding, or IRS Form 990 examination. Covers acknowledgment, corrective action plan, responsible party, completion date, and any right of appeal. Use when the controller, internal auditor, or compliance officer needs the management response that will be bound into the audit report or transmitted to the funding agency.",
+          "path": "plugins/finance-business/skills/audit-response-helper",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-single-audit-finding-response.md"
+          ],
+          "references": [
+            "single-audit-finding-anatomy.md"
+          ]
+        },
+        {
+          "name": "bond-disclosure-section",
+          "description": "Drafts the institutional information section of a bond offering official statement or continuing disclosure annual report \u2014 institutional history, governance, enrollment trends, financial highlights, debt portfolio, and legal proceedings note. Aligned with SEC Rule 15c2-12 (17 C.F.R. \u00a7 240.15c2-12) and MSRB Rule G-32. Use when the treasurer, CFO, or bond counsel needs the institutional narrative for an Appendix A to a bond offering or for the annual continuing disclosure filing on EMMA. Requires bond counsel and external auditor review.",
+          "path": "plugins/finance-business/skills/bond-disclosure-section",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-continuing-disclosure-appendix.md"
+          ],
+          "references": [
+            "rule-15c2-12-event-notices.md"
+          ]
+        },
+        {
+          "name": "budget-narrative-writer",
+          "description": "Drafts the budget narrative section of an institutional budget \u2014 annual operating, capital, auxiliary enterprise, or unit budget request \u2014 covering revenue assumptions, expense categories, headcount changes, strategic initiatives funded, and risk factors. Plain language for board and cabinet review. References Uniform Guidance cost principles at 2 C.F.R. Part 200 where federal funds are involved. Use when a budget officer, controller, vice president, dean, or director needs a defensible first draft of the narrative that accompanies the budget tables.",
+          "path": "plugins/finance-business/skills/budget-narrative-writer",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-college-of-arts-and-sciences-budget-narrative.md"
+          ],
+          "references": [
+            "uniform-guidance-cost-principles-map.md"
+          ]
+        },
+        {
+          "name": "financial-aid-package-impact-statement",
+          "description": "Drafts a statement analyzing the institutional financial impact of a proposed change to financial aid packaging \u2014 new institutional grant program, discount-rate target shift, merit/need balance change, or new affordability commitment. Covers enrollment yield projections, net tuition revenue impact, and Title IV implications under 34 C.F.R. Parts 668 and 685. Does NOT make policy recommendations. Use when the CFO, VP Enrollment, or Director of Financial Aid needs the financial analysis that supports a cabinet or board discussion of a packaging change.",
+          "path": "plugins/finance-business/skills/financial-aid-package-impact-statement",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-need-grant-impact-statement.md"
+          ],
+          "references": [
+            "title-iv-citation-map.md"
+          ]
+        },
+        {
+          "name": "fiscal-year-end-report",
+          "description": "Drafts the narrative section of a fiscal year-end financial report \u2014 variance analysis, key revenue and expense drivers, unrestricted vs. restricted fund performance, endowment performance summary, and forward outlook. Multi-version framing for GASB (public institutions) or FASB ASC 958 (private not-for-profits). Use when the controller, CFO, or director of accounting needs the prose section that accompanies the audited financial statements or the management discussion and analysis (MD&A).",
+          "path": "plugins/finance-business/skills/fiscal-year-end-report",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-fy2026-mdna.md"
+          ],
+          "references": [
+            "mdna-elements-gasb.md",
+            "net-asset-classifications-fasb-958.md"
+          ]
+        },
+        {
+          "name": "transparency-report-generator",
+          "description": "Drafts the narrative of an institutional transparency report \u2014 endowment investment policy summary, cost of attendance breakdown, Title IV outcomes (graduation rate, retention, cohort default rate), Common Data Set summary, IPEDS reporting summary, and faculty composition summary. Plain language; public-records-aware for public institutions. Use when the CFO, communications team, or president's office needs a stakeholder-facing transparency report that synthesizes existing federal and institutional disclosures.",
+          "path": "plugins/finance-business/skills/transparency-report-generator",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-fy2026-transparency-report.md"
+          ],
+          "references": [
+            "federal-disclosure-anchor-map.md"
+          ]
+        },
+        {
+          "name": "vendor-rfp-builder",
+          "description": "Drafts an institutional Request for Proposals (RFP) for a higher education procurement consistent with Uniform Guidance procurement standards at 2 C.F.R. \u00a7\u00a7 200.317\u2013200.327 for federally funded procurements and institutional procurement policy. Covers scope, vendor qualifications, evaluation criteria, FERPA/GLBA data handling requirements, Section 508 accessibility for IT, and submission timeline. Use when the purchasing director, contract officer, or department buyer needs the structured RFP for a competitive solicitation.",
+          "path": "plugins/finance-business/skills/vendor-rfp-builder",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-lms-rfp.md"
+          ],
+          "references": [
+            "uniform-guidance-procurement-methods.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "financial-aid",
+      "description": "Claude skills for the financial aid office in higher education \u2014 Title IV-compliant SAP appeals, professional judgment, return of Title IV, award letters, verification requests, financial aid appeals. Title IV citation precision throughout. FERPA-aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/financial-aid",
+      "skills": [
+        {
+          "name": "award-letter-explainer",
+          "description": "Drafts a plain-language explainer of a student's financial aid award letter (or College Financing Plan / Financial Aid Shopping Sheet) for the student and family, distinguishing grants from loans, subsidized from unsubsidized, and federal from institutional and outside aid. Use when a financial aid counselor, admissions counselor, or college access partner needs a readable companion explaining the award without replacing the official institutional disclosure document. Cites Title IV authority for the loan and grant programs but does NOT replace the institution's official award letter, the FAFSA Submission Summary, or the Master Promissory Note.",
+          "path": "plugins/financial-aid/skills/award-letter-explainer",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-first-year-award-explainer.md"
+          ],
+          "references": []
+        },
+        {
+          "name": "financial-aid-appeal-decision",
+          "description": "Structures the institution's decision letter on a student financial aid appeal \u2014 Satisfactory Academic Progress, dependency override, professional judgment, Cost of Attendance adjustment, or Return of Title IV \u2014 including the federal authority, the basis presented in the appeal, the institutional decision, any conditions on continued eligibility, and the next steps. Use when the financial aid director or designated appeal reviewer is ready to communicate a decision and needs the structured letter for the file and the student. Does NOT make the underlying decision \u2014 the institution's appeal reviewer makes the decision under federal regulation and institutional policy. This skill structures the communication.",
+          "path": "plugins/financial-aid/skills/financial-aid-appeal-decision",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-sap-appeal-grant-with-plan.md"
+          ],
+          "references": []
+        },
+        {
+          "name": "professional-judgment-justifier",
+          "description": "Drafts the narrative an aid administrator uses to document a professional judgment adjustment to a student's Cost of Attendance, family income, or dependency status under HEA \u00a7 479A and 34 C.F.R. \u00a7 668.32(b). Walks through the unusual circumstance, the supporting documentation, and the case-by-case reasoning that supports the adjustment. Use when a financial aid administrator needs to document the basis for a professional judgment file note that will appear in the student's aid record and be reviewable in a Department of Education program review or single audit. Does NOT make the adjustment decision \u2014 professional judgment is a statutorily authorized act of the financial aid administrator, exercised on a case-by-case basis under the law.",
+          "path": "plugins/financial-aid/skills/professional-judgment-justifier",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-loss-of-employment.md"
+          ],
+          "references": [
+            "professional-judgment-categories.md",
+            "professional-judgment-citation-map.md"
+          ]
+        },
+        {
+          "name": "return-of-title-iv-narrative",
+          "description": "Drafts the narrative explaining a Return of Title IV Funds (R2T4) calculation under 34 C.F.R. \u00a7 668.22 for a student who withdrew, including the date of determination, the percentage of the payment period or period of enrollment completed, the institutional and student shares of the return, and the post-withdrawal disbursement consideration. Use when a financial aid administrator needs to document the institution's R2T4 determination in plain language for the student, the file, and the program review trail. Does NOT perform the calculation \u2014 the institution's R2T4 worksheet (Department of Education R2T4 software or a vetted institutional equivalent) is the calculation of record. Output explains the worksheet.",
+          "path": "plugins/financial-aid/skills/return-of-title-iv-narrative",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-r2t4-mid-term-withdrawal.md"
+          ],
+          "references": [
+            "r2t4-citation-map.md",
+            "r2t4-order-of-return.md"
+          ]
+        },
+        {
+          "name": "sap-appeal-response",
+          "description": "Structures a student's Satisfactory Academic Progress (SAP) appeal narrative under 34 C.F.R. \u00a7 668.34, including the basis for the appeal (death in family, illness, military service, or other documented circumstance), the academic plan to regain SAP, and the supporting documentation. Use when a financial aid counselor is helping a student assemble a SAP appeal packet for review by the financial aid director or SAP appeal committee. Does NOT decide the appeal \u2014 eligibility to continue receiving Title IV aid is reserved to the financial aid administrator under federal regulation.",
+          "path": "plugins/financial-aid/skills/sap-appeal-response",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-medical-leave-appeal.md"
+          ],
+          "references": [
+            "sap-appeal-categories.md",
+            "sap-appeal-citation-map.md"
+          ]
+        },
+        {
+          "name": "verification-request-letter",
+          "description": "Drafts a letter to a student requesting the verification documents required under 34 C.F.R. \u00a7 668.51\u201361, with the verification group identified (V1, V4, V5, or institution-specific group), the data elements to verify, the documentation accepted, and the federal deadline language. Use when a financial aid counselor needs to issue a clear, FERPA-safe verification request to a student selected by the Department of Education or by the institution under its own verification policy. Cites the verification subpart with full Title IV precision.",
+          "path": "plugins/financial-aid/skills/verification-request-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-v5-verification-letter.md"
+          ],
+          "references": [
+            "verification-citation-map.md",
+            "verification-group-elements.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hr-faculty",
+      "description": "Claude skills for human resources and faculty affairs in higher education \u2014 staff job descriptions, faculty contract letters, evaluation narratives, FMLA-aware leave responses, ADA accommodation drafting via EEOC interactive process, search committee summaries. Title VII, ADA Titles I/II/III, Section 504, FMLA, USERRA, PWFA, PUMP Act aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/hr-faculty",
+      "skills": [
+        {
+          "name": "ada-accommodation-drafter",
+          "description": "Drafts the EEOC interactive-process documentation for an employee accommodation request under ADA Title I (42 U.S.C. \u00a7 12111; 29 C.F.R. Part 1630) and Section 504 (29 U.S.C. \u00a7 794) \u2014 request memorialization, medical documentation request, interactive meeting summary, accommodation determination communication, and follow-up plan. Pregnant Workers Fairness Act overlay where the request relates to pregnancy. Use when an ADA coordinator or HR partner is documenting a faculty or staff accommodation request and needs structured drafts of each step. Does NOT determine reasonable accommodation, undue hardship, or essential job functions \u2014 those determinations are reserved to the ADA/504 coordinator after the interactive process.",
+          "path": "plugins/hr-faculty/skills/ada-accommodation-drafter",
+          "advisory_scaffolding": true,
+          "examples": [
+            "return-to-work-accommodation-file.md"
+          ],
+          "references": [
+            "interactive-process-checklist.md"
+          ]
+        },
+        {
+          "name": "evaluation-narrative-helper",
+          "description": "Structures the narrative section of a staff or non-tenure faculty performance evaluation \u2014 performance against objectives, strengths, areas for development, and goals for the next review period. Use when a supervisor or department chair has gathered evidence for a year-end or probationary-period review and needs a structured first draft of the narrative. Title VII-aware (no protected-class basis for evaluation). Does NOT assign ratings, recommend personnel actions, or recommend non-renewal \u2014 those acts are reserved to the supervisor of record, HR, and the appropriate review chain.",
+          "path": "plugins/hr-faculty/skills/evaluation-narrative-helper",
+          "advisory_scaffolding": false,
+          "examples": [
+            "student-affairs-coordinator-annual-review.md"
+          ],
+          "references": [
+            "evaluation-language-to-avoid.md"
+          ]
+        },
+        {
+          "name": "faculty-contract-letter",
+          "description": "Drafts a faculty appointment or reappointment contract letter \u2014 tenure-track, non-tenure-track, visiting, or adjunct \u2014 covering rank, start date, salary, benefits, term or at-will status, tenure clock if applicable, contingencies (background check, credentialing, accreditor reporting, export control screening, I-9, visa), and dispute resolution per institutional policy. Use when a dean, provost's office, or department chair has authorized an offer and HR or academic affairs needs a complete draft letter for review. Does NOT commit the institution to terms not yet authorized and does NOT determine tenure eligibility \u2014 those acts are reserved to the provost and the appropriate review bodies.",
+          "path": "plugins/hr-faculty/skills/faculty-contract-letter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "assistant-professor-tenure-track-letter.md"
+          ],
+          "references": [
+            "appointment-type-decision-tree.md"
+          ]
+        },
+        {
+          "name": "leave-request-response",
+          "description": "Drafts the institution's response to an employee leave request \u2014 Family and Medical Leave Act, parental, sick, military (USERRA), pregnancy-related accommodation (Pregnant Workers Fairness Act), nursing (PUMP Act), bereavement, jury duty. Identifies the likely applicable leave type, certification requirements, intermittent-leave designation where relevant, and the institution's notification and tracking steps. Use when an employee has submitted a leave request and HR needs a structured first draft of the response letter and tracking record. Does NOT determine FMLA eligibility or designate FMLA leave \u2014 those acts are reserved to HR under 29 C.F.R. \u00a7 825.300.",
+          "path": "plugins/hr-faculty/skills/leave-request-response",
+          "advisory_scaffolding": false,
+          "examples": [
+            "fmla-serious-health-condition-response.md"
+          ],
+          "references": [
+            "leave-type-decision-map.md"
+          ]
+        },
+        {
+          "name": "search-committee-summary",
+          "description": "Drafts a search committee summary report for a faculty or staff search \u2014 committee composition, position description, recruitment efforts, applicant pool demographics (aggregated, not individualized), screening criteria, interviews conducted, finalist recommendation forwarded to the hiring authority. Title VI, Title VII, Title IX, Section 504, and ADEA nondiscrimination-aware. Use when a search has reached the finalist stage and the committee chair needs to document the process for the hiring authority and the institution's equity/compliance review. Does NOT recommend the hire \u2014 the committee summary informs the hiring authority's decision.",
+          "path": "plugins/hr-faculty/skills/search-committee-summary",
+          "advisory_scaffolding": false,
+          "examples": [
+            "staff-director-search-summary.md"
+          ],
+          "references": [
+            "search-committee-fairness-checklist.md"
+          ]
+        },
+        {
+          "name": "staff-job-description",
+          "description": "Drafts a higher-education staff position description with essential job functions, required qualifications, preferred qualifications, supervisory relationships, FLSA classification rationale, working conditions, physical requirements, and nondiscrimination language. Use when a hiring manager, department head, or HR generalist is opening a new staff position, refreshing a stale description before posting, or rebuilding a description to support an ADA analysis. Title VI, Title VII, ADA, Section 504, ADEA, and Title IX nondiscrimination-aware. Does NOT classify FLSA status \u2014 that determination is reserved to HR compensation under the institution's classification policy.",
+          "path": "plugins/hr-faculty/skills/staff-job-description",
+          "advisory_scaffolding": false,
+          "examples": [
+            "academic-advisor-position.md"
+          ],
+          "references": [
+            "essential-functions-checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "it-information-security",
+      "description": "Claude skills for IT and information security in higher education \u2014 AI acceptable use policy, FERPA data handling policy, vendor risk questionnaires, incident response classification, system of record mapping, AI governance checklists. NIST AI RMF anchored. FERPA, GLBA Safeguards Rule, HIPAA, multi-state AI law overlay. NIST CSF 2.0 referenced.",
+      "version": "1.0.0",
+      "path": "plugins/it-information-security",
+      "skills": [
+        {
+          "name": "ai-acceptable-use-policy",
+          "description": "Drafts the institution's AI Acceptable Use Policy covering permitted uses, prohibited uses, FERPA-protected data handling in AI tools, sensitive data restrictions, vendor approval pathway, classroom and research considerations, faculty/staff and student rules, attribution and authorship, and the policy review cadence. Anchored to the NIST AI Risk Management Framework (Govern, Map, Measure, Manage) with multi-state AI law overlay. Use when the CIO, CISO, provost, or AI governance committee needs a structured first draft to circulate for review by general counsel, the FERPA officer, faculty senate, and the information security officer.",
+          "path": "plugins/it-information-security/skills/ai-acceptable-use-policy",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-ai-aup.md"
+          ],
+          "references": [
+            "nist-ai-rmf-crosswalk.md",
+            "state-ai-law-overlay.md"
+          ]
+        },
+        {
+          "name": "ai-governance-checklist",
+          "description": "Drafts an AI governance checklist for an institutional AI use case \u2014 review and approval gates aligned to the NIST AI Risk Management Framework Govern, Map, Measure, and Manage functions. Covers use case scoping, data classification, vendor assessment, model selection, FERPA and privacy assessment, accessibility (Section 504 / ADA), nondiscrimination (Title VI / Title IX / Section 504), academic integrity implications, ongoing monitoring, and decommissioning. Multi-state AI law overlay. Use when the AI governance committee, CIO, CISO, provost, or sponsoring functional area is reviewing a new or renewing AI use case at the institution.",
+          "path": "plugins/it-information-security/skills/ai-governance-checklist",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-advising-early-alert.md"
+          ],
+          "references": [
+            "state-ai-law-by-use-case.md",
+            "use-case-risk-tier-rubric.md"
+          ]
+        },
+        {
+          "name": "ferpa-data-handling-policy",
+          "description": "Drafts the institution's FERPA data handling policy covering the definition of education records, directory information, parent and student rights, the school official exception (34 C.F.R. \u00a7 99.31(a)(1)), the studies exception (34 C.F.R. \u00a7 99.31(a)(6)), legitimate educational interest, third-party vendor flow-down, data minimization, retention, breach response, and the annual notification of rights (34 C.F.R. \u00a7 99.7). Use when the FERPA officer, registrar, CIO, or information security officer needs a structured first draft of the institutional FERPA data handling policy ahead of review by general counsel and the institutional FERPA officer.",
+          "path": "plugins/it-information-security/skills/ferpa-data-handling-policy",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-ferpa-data-handling.md"
+          ],
+          "references": [
+            "ferpa-citation-map.md"
+          ]
+        },
+        {
+          "name": "incident-response-classifier",
+          "description": "Drafts the institution's incident response classification framework \u2014 severity tiers, incident types (account compromise, data exfiltration, ransomware, phishing, FERPA disclosure, GLBA-covered data exposure, ransomware involving research data), notification triggers under FERPA, the GLBA Safeguards Rule, state breach notification laws, Office for Civil Rights notification for Title IX-adjacent incidents, and contract notification obligations, and the institutional response chain. Anchored to NIST Cybersecurity Framework 2.0 Respond function. Use when the CISO, CIO, or institutional emergency response committee needs a structured classification framework that drives notification timing, escalation, and post-incident review.",
+          "path": "plugins/it-information-security/skills/incident-response-classifier",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-tier1-account-compromise.md"
+          ],
+          "references": [
+            "notification-triggers-by-data-class.md"
+          ]
+        },
+        {
+          "name": "system-of-record-mapper",
+          "description": "Drafts a system-of-record mapping document for the institution \u2014 identifying which system is authoritative for which data element across student, employee, financial, research, and donor domains, with data classification, FERPA/HIPAA/GLBA/PCI overlay, system owners, data stewards, and the integration map. Foundation for FERPA notice updates, breach response readiness, vendor due diligence, and AI use case review. Use when the CIO, CISO, FERPA officer, or data governance committee needs a single document that ties every sensitive data element to a system, an owner, and a steward.",
+          "path": "plugins/it-information-security/skills/system-of-record-mapper",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-system-of-record-map.md"
+          ],
+          "references": [
+            "data-element-overlay-quick-reference.md"
+          ]
+        },
+        {
+          "name": "vendor-risk-questionnaire",
+          "description": "Drafts a vendor risk questionnaire for a new or renewing vendor handling institutional data \u2014 covering data classification, FERPA flow-down, GLBA Safeguards Rule alignment, security controls (SOC 2 Type II, ISO 27001, HECVAT), incident response service-level commitments, subprocessor disclosure, AI and machine learning use, data residency, encryption at rest and in transit, access controls, and retention and deletion. Use when procurement, the CISO, the FERPA officer, or an institutional sponsor is bringing in a new vendor or renewing an existing one and needs a structured questionnaire to drive due diligence and contract language.",
+          "path": "plugins/it-information-security/skills/vendor-risk-questionnaire",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-analytics-vendor.md"
+          ],
+          "references": [
+            "hecvat-cross-reference.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "president-cabinet",
+      "description": "Claude skills for the president's office and cabinet in higher education \u2014 campus messages, board briefings, crisis comms (Clery Timely Warning and Emergency Notification), strategic plan narratives, accreditation updates, donor letters. FERPA, Clery, Title IX, 34 C.F.R. Part 602 aware. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/president-cabinet",
+      "skills": [
+        {
+          "name": "accreditation-update",
+          "description": "Drafts an internal update memo or campus message on the institution's accreditation status \u2014 position in the reaffirmation cycle, response to an accreditor inquiry, progress on a quality enhancement plan, follow-up to a focused visit, or notice of a substantive change. Use when the president, accreditation liaison officer, or chief of staff needs a concise, accurate update for the cabinet, the board, or the broader campus. Cites 34 C.F.R. Part 602 and accreditor-specific standards at a high level. General counsel review required before transmittal.",
+          "path": "plugins/president-cabinet/skills/accreditation-update",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-fifth-year-update.md"
+          ],
+          "references": [
+            "accreditor-status-language.md",
+            "substantive-change-quick-reference.md"
+          ]
+        },
+        {
+          "name": "board-briefing-memo",
+          "description": "Drafts a memo from the president or chief of staff to the board chair or full board on a current institutional matter \u2014 finances, enrollment, athletics, accreditation, legislative or regulatory, legal, or strategic. Use when the cabinet needs a concise, evidence-based briefing for the board between regularly scheduled meetings or in advance of a regularly scheduled meeting. Output is action-oriented, cites the underlying data and authority, distinguishes information items from action items, and is reviewable by general counsel before transmittal.",
+          "path": "plugins/president-cabinet/skills/board-briefing-memo",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-enrollment-variance-memo.md"
+          ],
+          "references": [
+            "data-source-citation-patterns.md",
+            "memo-classification-guide.md"
+          ]
+        },
+        {
+          "name": "campus-message-drafter",
+          "description": "Drafts a campus-wide message from the president or cabinet on a non-emergency topic \u2014 an institutional decision, strategic plan milestone, recognition, condolence, response to an external event, accreditation news, or policy change. Use when the president's office, chief of staff, or communications officer needs a first draft that is plain-spoken, empathetic where appropriate, FERPA-safe when individuals are referenced, and reviewable by general counsel before transmittal. Not for Clery Timely Warning or Clery Emergency Notification \u2014 those use the crisis-comms-template skill.",
+          "path": "plugins/president-cabinet/skills/campus-message-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-condolence-message.md",
+            "brookmere-strategic-plan-launch.md"
+          ],
+          "references": [
+            "ferpa-condolence-language.md",
+            "message-categories-and-cautions.md"
+          ]
+        },
+        {
+          "name": "crisis-comms-template",
+          "description": "Drafts the institution's crisis communications templates covering Clery Timely Warning (34 C.F.R. \u00a7 668.46(e)), Clery Emergency Notification (34 C.F.R. \u00a7 668.46(g)), post-event campus update, and family liaison message. Use when the president's office, communications officer, campus safety officer, or emergency manager is building or refreshing the institution's crisis communications playbook. Distinguishes the two distinct Clery legal triggers and audiences. Templates support faster authorized release during an event; they do not replace the on-duty decision-maker.",
+          "path": "plugins/president-cabinet/skills/crisis-comms-template",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-tabletop-template-set.md"
+          ],
+          "references": [
+            "clery-trigger-comparison.md",
+            "notification-channel-matrix.md"
+          ]
+        },
+        {
+          "name": "donor-letter-drafter",
+          "description": "Drafts a presidential letter to a donor \u2014 recognition of a recent gift, stewardship update on a named fund, response to a giving inquiry, condolence to a donor family, or invitation to a campaign conversation. Use when the president's office or the vice president for advancement needs a plain, sincere, gift-history-aware letter from the president. Cites IRS \u00a7 170(f)(8) when the letter doubles as a gift acknowledgment, but defers detailed substantiation language to the advancement plugin's gift-acknowledgment-tax-letter skill. General counsel review is encouraged for any letter that creates or references a contractual obligation.",
+          "path": "plugins/president-cabinet/skills/donor-letter-drafter",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-named-scholarship-stewardship.md"
+          ],
+          "references": [
+            "donor-letter-occasions.md",
+            "named-fund-stewardship-elements.md"
+          ]
+        },
+        {
+          "name": "strategic-plan-narrative",
+          "description": "Drafts the narrative section of an institutional strategic plan \u2014 five-year or rolling three-year \u2014 covering vision, mission alignment, strategic priorities, success metrics, and stakeholder engagement. Use when the president, provost, or strategic planning committee chair needs a first draft of the narrative the institution publishes alongside its priorities, metrics, and engagement summary. Multi-accreditor aware \u2014 references SACSCOC, HLC, MSCHE, NWCCU, NECHE, and WSCUC planning standards at a high level. NIST AI Risk Management Framework aligned. General counsel review required before publication.",
+          "path": "plugins/president-cabinet/skills/strategic-plan-narrative",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-forward-2031-narrative.md"
+          ],
+          "references": [
+            "accreditor-planning-standards-crosswalk.md",
+            "stakeholder-engagement-methodology-patterns.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "research-compliance",
+      "description": "Claude skills for the office of research compliance in higher education \u2014 IRB protocol summaries, conflict-of-interest narratives, research misconduct response, grant budget justifications, sponsored program progress reports, export control questionnaires. Common Rule (45 C.F.R. \u00a7 46), 42 C.F.R. Parts 50/93/94, and EAR/ITAR/OFAC anchored. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/research-compliance",
+      "skills": [
+        {
+          "name": "conflict-of-interest-narrative",
+          "description": "Drafts a significant financial interest (SFI) disclosure narrative and management plan helper for investigators on federally funded research, aligned with PHS regulations at 42 C.F.R. Part 50, Subpart F and NSF requirements at 45 C.F.R. Part 94. Use when an investigator must disclose an outside relationship, equity holding, intellectual property royalty, or paid speaking engagement that may be related to the investigator's institutional research responsibilities. Does NOT determine whether a financial conflict of interest exists \u2014 that determination is reserved to the institutional designated official.",
+          "path": "plugins/research-compliance/skills/conflict-of-interest-narrative",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-equity-disclosure.md"
+          ],
+          "references": [
+            "phs-nsf-coi-comparison.md"
+          ]
+        },
+        {
+          "name": "export-control-questionnaire",
+          "description": "Structures an export control questionnaire response for a sponsored research project, technology transfer, foreign collaboration, or international travel, organizing technical scope, foreign national involvement, deemed export risk, and sanctioned-country contact under the Export Administration Regulations (15 C.F.R. Parts 730\u2013774), the International Traffic in Arms Regulations (22 C.F.R. Parts 120\u2013130), and OFAC sanctions (31 C.F.R.). Use when a faculty member, research administrator, or international programs officer must complete an export control review form. Does NOT make a jurisdiction or licensing determination \u2014 that determination is reserved to the institutional empowered official.",
+          "path": "plugins/research-compliance/skills/export-control-questionnaire",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-collaboration-questionnaire.md"
+          ],
+          "references": [
+            "restricted-party-screening-checklist.md"
+          ]
+        },
+        {
+          "name": "grant-budget-justification",
+          "description": "Drafts a budget justification narrative for a federal grant proposal aligned with Uniform Guidance cost principles at 2 C.F.R. Part 200, Subpart E. Use when a principal investigator or sponsored programs analyst is preparing the budget justification for an NIH, NSF, USDA, DOD, NASA, or DOE grant submission, or for a federal pass-through award. Walks the user through personnel, fringe, equipment, supplies, travel, participant support, subawards, consultants, other direct costs, and indirect costs with cost principle citations.",
+          "path": "plugins/research-compliance/skills/grant-budget-justification",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-nih-r01-justification.md"
+          ],
+          "references": [
+            "uniform-guidance-cost-principles-map.md"
+          ]
+        },
+        {
+          "name": "irb-protocol-summary",
+          "description": "Structures a human subjects research protocol summary for IRB submission, organizing principal investigator information, study design, subject population, risks and benefits, recruitment, informed consent, data handling, and conflict-of-interest disclosure under the Common Rule (45 C.F.R. \u00a7 46). Use when a faculty member, graduate student, or sponsored programs analyst needs a structured first draft to attach to the institution's IRB application of record. Does NOT determine exempt, expedited, or full-board review category \u2014 that determination is reserved to the IRB chair or designee under 45 C.F.R. \u00a7 46.110.",
+          "path": "plugins/research-compliance/skills/irb-protocol-summary",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-survey-protocol.md"
+          ],
+          "references": [
+            "common-rule-citation-map.md",
+            "subpart-population-checklist.md"
+          ]
+        },
+        {
+          "name": "research-misconduct-response",
+          "description": "Structures the institution's inquiry-stage response to an allegation of research misconduct under 42 C.F.R. Part 93, organizing the timeline, sequestration of evidence, notice to the respondent, inquiry committee charge, and reporting to the Office of Research Integrity. Use when the institutional research integrity officer or designee receives a credible allegation of fabrication, falsification, or plagiarism in PHS-funded research and must launch the inquiry stage. Does NOT make a determination of misconduct \u2014 that determination is reserved to the institutional deciding official after investigation, and to ORI on final review.",
+          "path": "plugins/research-compliance/skills/research-misconduct-response",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-fabrication-allegation.md"
+          ],
+          "references": [
+            "inquiry-stage-timeline.md"
+          ]
+        },
+        {
+          "name": "sponsored-program-progress-report",
+          "description": "Drafts the narrative section of a sponsor progress report (NIH Research Performance Progress Report (RPPR), NSF Annual or Final Project Report, or equivalent) for a federally funded grant or cooperative agreement. Use when a principal investigator or sponsored programs analyst is preparing the required annual or final report to the sponsor. Walks the user through accomplishments, products, participants, impact, changes, and special reporting requirements per the federal RPPR format and Uniform Guidance reporting obligations.",
+          "path": "plugins/research-compliance/skills/sponsored-program-progress-report",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-nsf-annual-report.md"
+          ],
+          "references": [
+            "rppr-section-checklist.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "student-affairs",
+      "description": "Claude skills for student affairs and the dean of students \u2014 conduct letters, Title IX investigation summaries, residence life incidents, student org recognition, mental health resources, accommodation letters, FERPA-aware parent communication. Title IX, FERPA, Section 504, ADA, Clery citation hygiene. NIST AI RMF aligned.",
+      "version": "1.0.0",
+      "path": "plugins/student-affairs",
+      "skills": [
+        {
+          "name": "accommodation-letter",
+          "description": "Drafts a Section 504 / ADA accommodation determination notice to the student following the institution's interactive process under 29 U.S.C. \u00a7 794; 34 C.F.R. Part 104, 42 U.S.C. \u00a7 12131 et seq.; 28 C.F.R. Part 35 (public institutions), and 42 U.S.C. \u00a7 12181 et seq.; 28 C.F.R. Part 36 (private institutions). Lists the approved accommodations, the duration, the appeal pathway, and the disclosure rules to faculty. Does NOT make the determination \u2014 structures the communication after the interactive process is complete.",
+          "path": "plugins/student-affairs/skills/accommodation-letter",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-extended-testing-time-letter.md"
+          ],
+          "references": [
+            "504-ada-citation-map.md",
+            "faculty-disclosure-rules.md"
+          ]
+        },
+        {
+          "name": "mental-health-resource-message",
+          "description": "Drafts an empathetic, trauma-informed, plain-language outreach message to a student of concern, routing the student to counseling, the dean of students, Title IX if relevant, ADA/disability services if relevant, and crisis resources including the 988 Suicide and Crisis Lifeline. Distinguishes voluntary support resources from mandated routing. FERPA-aware throughout. Use when a faculty member, residence-life staff member, advisor, or dean of students staffer needs to reach out to a student whose well-being is a concern.",
+          "path": "plugins/student-affairs/skills/mental-health-resource-message",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-outreach-after-missed-classes.md"
+          ],
+          "references": [
+            "resource-routing-quickref.md",
+            "trauma-informed-language-checklist.md"
+          ]
+        },
+        {
+          "name": "parent-communication-helper",
+          "description": "Drafts a FERPA-aware response to a parent inquiry about a student, walking through the four FERPA disclosure pathways under 20 U.S.C. \u00a7 1232g; 34 C.F.R. Part 99 \u2014 written consent under \u00a7 99.30, financial-dependent under \u00a7 99.31(a)(8), unrestricted directory information under \u00a7 99.37, and health-or-safety emergency under \u00a7 99.36. If none of the four pathways applies, the message politely declines to share non-directory information and routes the parent to the student. Use when a dean of students office, registrar, financial aid office, or residence life office receives a parent inquiry.",
+          "path": "plugins/student-affairs/skills/parent-communication-helper",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-parent-inquiry-no-pathway.md"
+          ],
+          "references": [
+            "directory-information-checklist.md",
+            "ferpa-four-pathways.md"
+          ]
+        },
+        {
+          "name": "residence-life-incident-report",
+          "description": "Drafts a residence-life staff incident report capturing the facts of an event in a residence hall (policy violation, safety incident, mental health concern, suspected Clery-reportable crime, ADA accommodation concern) and routing the matter to the correct office (conduct, counseling, Title IX coordinator, ADA office, police, Clery compliance). FERPA-aware throughout. Use when a resident assistant, residence-hall director, or area coordinator needs to document an incident and route it correctly.",
+          "path": "plugins/student-affairs/skills/residence-life-incident-report",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-noise-and-alcohol-incident.md"
+          ],
+          "references": [
+            "ferpa-disclosure-quickref.md",
+            "routing-decision-tree.md"
+          ]
+        },
+        {
+          "name": "student-conduct-letter",
+          "description": "Drafts a notice-of-charges letter for a student conduct hearing, including the alleged code-of-conduct violation, hearing date and location, the respondent's procedural rights (notice, opportunity to be heard, advisor of choice, witnesses, written decision, appeal), and the appeal pathway. Use when a conduct administrator at a college or university needs a procedurally sound first draft consistent with constitutional due process at public institutions and published-policy contract obligations at private institutions. Does NOT recommend a sanction or pre-judge responsibility.",
+          "path": "plugins/student-affairs/skills/student-conduct-letter",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-alcohol-violation-notice.md"
+          ],
+          "references": [
+            "due-process-citation-map.md",
+            "respondent-rights-checklist.md"
+          ]
+        },
+        {
+          "name": "student-org-recognition",
+          "description": "Drafts a recognition or recognition-renewal letter for a registered student organization, confirming nondiscrimination compliance, advisor designation, financial accountability, and conduct expectations. References Title VI, Title IX, the institution's nondiscrimination policy, the federal nondiscrimination framework, and First Amendment / private-institution-policy considerations. Use when a student involvement office, dean of students office, or student government adviser needs a clean, defensible letter.",
+          "path": "plugins/student-affairs/skills/student-org-recognition",
+          "advisory_scaffolding": false,
+          "examples": [
+            "brookmere-renewal-letter.md"
+          ],
+          "references": [
+            "nondiscrimination-citation-map.md",
+            "recognition-letter-elements.md"
+          ]
+        },
+        {
+          "name": "title-ix-investigation-summary",
+          "description": "Structures a Title IX investigation summary organizing the allegations, the procedural history, the investigative steps taken, the evidence reviewed, the witness interviews conducted, and the policy provisions in effect. Use when a Title IX investigator at a college or university needs to produce the written investigation report under the institution's Title IX grievance procedures at 20 U.S.C. \u00a7 1681; 34 C.F.R. Part 106. Does NOT reach a finding of responsibility, does NOT predict a hearing outcome, does NOT recommend a sanction.",
+          "path": "plugins/student-affairs/skills/title-ix-investigation-summary",
+          "advisory_scaffolding": true,
+          "examples": [
+            "brookmere-investigation-summary.md"
+          ],
+          "references": [
+            "investigation-record-checklist.md",
+            "title-ix-citation-map.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "plugins": 14,
+    "skills": 87,
+    "skills_with_advisory_scaffolding": 19
+  }
+}

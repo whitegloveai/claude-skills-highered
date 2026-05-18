@@ -1,0 +1,9 @@
+{
+  "name": "it-information-security",
+  "description": "Claude skills for IT and information security in higher education — AI acceptable use policy, FERPA data handling policy, vendor risk questionnaires, incident response classification, system of record mapping, AI governance checklists. NIST AI RMF anchored. FERPA, GLBA Safeguards Rule, HIPAA, multi-state AI law overlay. NIST CSF 2.0 referenced.",
+  "version": "1.0.0",
+  "author": {"name": "WhitegloveAI", "email": "skills@whitegloveai.com", "url": "https://whitegloveai.com"},
+  "homepage": "https://whitegloveai.com/eduhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-highered",
+  "license": "MIT"
+}
